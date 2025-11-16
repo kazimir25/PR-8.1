@@ -1,0 +1,4 @@
+﻿  PR 8.1 C.cpp
+D:\repos\PR 8\PR 8.1 C\PR 8.1 C\PR 8.1 C.cpp(9,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\repos\PR 8\PR 8.1 C\PR 8.1 C\PR 8.1 C.cpp(25,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  PR 8.1 C.vcxproj -> D:\repos\PR 8\PR 8.1 C\PR 8.1 C\x64\Debug\PR 8.1 C.exe

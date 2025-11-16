@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\repos\\PR 8\\PR 8.1 S\\PR 8.1 S\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD7D1A44-67C4-40B0-BE9E-BB916B2E824C}|PR 8.1 S.vcxproj|D:\\repos\\PR 8\\PR 8.1 S\\PR 8.1 S\\PR 8.1 S.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FD7D1A44-67C4-40B0-BE9E-BB916B2E824C}|PR 8.1 S.vcxproj|solutionrelative:PR 8.1 S.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0EA7CB-C1E3-E09E-54C7-0398715D6A5E}|..\\UnitTest 8.1 S\\UnitTest 8.1 S.vcxproj|D:\\repos\\PR 8\\PR 8.1 S\\UnitTest 8.1 S\\UnitTest 8.1 S.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest 8.1 S.cpp",
+              "DocumentMoniker": "D:\\repos\\PR 8\\PR 8.1 S\\UnitTest 8.1 S\\UnitTest 8.1 S.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest 8.1 S\\UnitTest 8.1 S.cpp",
+              "ToolTip": "D:\\repos\\PR 8\\PR 8.1 S\\UnitTest 8.1 S\\UnitTest 8.1 S.cpp",
+              "RelativeToolTip": "..\\UnitTest 8.1 S\\UnitTest 8.1 S.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T17:19:14.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PR 8.1 S.cpp",
+              "DocumentMoniker": "D:\\repos\\PR 8\\PR 8.1 S\\PR 8.1 S\\PR 8.1 S.cpp",
+              "RelativeDocumentMoniker": "PR 8.1 S.cpp",
+              "ToolTip": "D:\\repos\\PR 8\\PR 8.1 S\\PR 8.1 S\\PR 8.1 S.cpp",
+              "RelativeToolTip": "PR 8.1 S.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T17:15:12.453Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
