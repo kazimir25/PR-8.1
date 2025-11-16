@@ -1,0 +1,12 @@
+﻿  UnitTest 8.1.cpp
+D:\repos\PR 8\UnitTest 8.1\UnitTest 8.1.cpp(1,9): warning C4603: '_CRT_SECURE_NO_WARNINGS': macro is not defined or definition is different after precompiled header use
+  (compiling source file '/UnitTest%208.1.cpp')
+      D:\repos\PR 8\UnitTest 8.1\UnitTest 8.1.cpp(1,9):
+      Add macro to precompiled header instead of defining here
+      D:\repos\PR 8\UnitTest 8.1\UnitTest 8.1.cpp(2,1):
+      use of precompiled header
+  
+D:\repos\PR 8\PR 8.1\PR 8.1.cpp(8,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest%208.1.cpp')
+  
+  UnitTest 8.1.vcxproj -> D:\repos\PR 8\PR 8.1\x64\Debug\UnitTest 8.1.dll

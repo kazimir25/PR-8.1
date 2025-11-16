@@ -1,0 +1,10 @@
+﻿  UnitTest 8.1R.cpp
+D:\repos\PR 8\PR 8.1R\UnitTest 8.1R\UnitTest 8.1R.cpp(1,9): warning C4603: '_CRT_SECURE_NO_WARNINGS': macro is not defined or definition is different after precompiled header use
+  (compiling source file '/UnitTest%208.1R.cpp')
+      D:\repos\PR 8\PR 8.1R\UnitTest 8.1R\UnitTest 8.1R.cpp(1,9):
+      Add macro to precompiled header instead of defining here
+      D:\repos\PR 8\PR 8.1R\UnitTest 8.1R\UnitTest 8.1R.cpp(2,1):
+      use of precompiled header
+  
+     Creating library D:\repos\PR 8\PR 8.1R\PR 8.1R\x64\Debug\UnitTest 8.1R.lib and object D:\repos\PR 8\PR 8.1R\PR 8.1R\x64\Debug\UnitTest 8.1R.exp
+  UnitTest 8.1R.vcxproj -> D:\repos\PR 8\PR 8.1R\PR 8.1R\x64\Debug\UnitTest 8.1R.dll
